@@ -1,0 +1,40 @@
+:root {
+    --bg-color: #121212;
+    --text-color: #00ffcc;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family:'Courier New', monospace;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+.clock-container {
+    text-align: center;
+}
+
+#clock {
+    font-size: 5rem;
+    letter-spacing: 0.1em;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+/* Light Theme Styles */
+.light-theme {
+    --bg-color: #f0f0f0;
+    --text-color: #333;
+}
